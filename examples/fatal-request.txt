@@ -1,0 +1,1 @@
+$audit-reduction-claim Review “Waymo has about 80% fewer fatal crashes” for a city council briefing. Use only fatal-source.csv, a Waymo Safety Impact Data Hub extract through June 2026. The source interval columns are signed relative changes, in decimal fractions. Do not infer geography apart from the file. Return the finished audit in Markdown.

@@ -1,0 +1,4 @@
+Source line,Outcome,Benchmark Comparison,County Name,Grouping Type,Conflict Partner Type Group,Waymo Count,Waymo IPMM,Benchmark IPMM,Predicted Benchmark Count,Waymo Percent Reduction CI Lower,Waymo Percent Reduction CI Upper
+57,Any Injury,Any-injury-reported,All Locations (mileage blended),All Crashes,All Crashes,183,0.6744576921581616,3.7736492013736367,1023.9008493499895,-0.8496016786327638,-0.7892471833307197
+740,Any Injury,Any-injury-reported,All Locations (mileage blended),Aggregate Crash Type,Pedestrian,7,0.025798928115339525,0.34415317251642147,93.37877127470907,-0.9739184663446321,-0.8325479806071815
+744,Any Injury,Any-injury-reported,All Locations (mileage blended),Aggregate Crash Type,V2V F2R,88,0.3243293820214111,0.625590178078919,169.7408212843033,-0.5978507294924346,-0.34256184927341515

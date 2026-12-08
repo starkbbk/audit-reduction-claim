@@ -1,0 +1,1 @@
+$audit-reduction-claim Check whether we can say “Driverless taxis cut rear-end injury crashes in half.” Use only rear-end-source.csv, from the Waymo Safety Impact Data Hub, through June 2026. V2V F2R means vehicle-to-vehicle front-to-rear. The source interval columns are signed relative changes, in decimal fractions. Return the finished audit in Markdown.

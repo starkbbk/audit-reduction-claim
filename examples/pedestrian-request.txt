@@ -1,0 +1,1 @@
+Can you verify that Waymo had 93% fewer pedestrian injury crashes and write the sentence a council member can repeat? Use only pedestrian-source.csv (Waymo Safety Impact Data Hub snapshot through June 2026). The source interval columns are signed relative changes, in decimal fractions. Return the finished audit in Markdown.
